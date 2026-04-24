@@ -1,0 +1,9 @@
+[package]
+name = "candle-torch"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+candle-core = { version = "0.10.2", features = ["cuda"] }
+candle-nn = "0.10.2"
+rs_poker = { version = "4.1.0", default-features = false }
